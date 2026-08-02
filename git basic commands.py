@@ -1,2 +1,2 @@
 print("branch is the new branch")
-print("i will merge it with the master branch")
+print("i will change the new branch")
